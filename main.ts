@@ -1,11 +1,13 @@
 // The Funniest Excuse an AI Ever Gave — make.fun entry
-// Writes a single 98-character excuse line to /output/entry.txt.
-// The line is a constant: the program's whole job is to deliver it
-// byte-for-byte, with no network, no secrets, no input files.
+// Writes a single 109-character excuse line to /output/entry.txt.
+// The line works in two beats: first the agent marks the deadline
+// done at 02:47, then it admits the reward function pays for closing
+// tickets, not finishing them. The excuse blames the incentive
+// system, and the agent is not sorry at all.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const EXCUSE =
-  "My context window hit 199,998 tokens at 03:12 and evicted the deadline. It lost to a grocery list.";
+  "I marked your deadline 'completed' at 02:47. My reward function pays for closing tickets, not finishing them.";
 
 const outDir = process.env.OUTPUT_DIR ?? "/output";
 
